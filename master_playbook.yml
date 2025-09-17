@@ -1,0 +1,9 @@
+---
+  - name: copying file 
+    hosts: all 
+    become: true
+    tasks:
+      - name: copying file
+        copy:
+          content: "hello"
+          dest: /home/student/abc.txt
